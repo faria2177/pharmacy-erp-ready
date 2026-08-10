@@ -1,0 +1,19 @@
+@echo off
+echo Creating Pharmacy ERP Project Structure...
+
+mkdir config
+mkdir auth
+mkdir modules\medicines
+mkdir modules\pos
+mkdir api
+mkdir assets\css
+mkdir assets\js
+mkdir storage\cache
+
+echo. > storage\.gitkeep
+echo. > storage\cache\.gitkeep
+echo. > assets\css\style.css
+echo. > assets\js\app.js
+
+echo Setup Complete! Now create the PHP files manually or copy from the AI.
+pause
